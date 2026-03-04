@@ -1,0 +1,138 @@
+/* Main title section */
+.main {
+  height: 270px;
+  width: 100%;
+  margin-top: -60px;
+}
+
+h6 {
+  font-size: 16.8vw;
+  color: tomato;
+  overflow: hidden;
+}
+
+h6 span {
+  display: inline-block;
+}
+
+/* Header section with video background */
+.header {
+  height: 34vw;
+  margin: 30px auto;
+  background-size: contain;
+  position: relative;
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.header video {
+  width: 100%;
+  background-size: cover;
+  border-radius: 50px;
+}
+
+/* Custom cursor styling */
+.cursor {
+  width: 40px;
+  height: 40px;
+  position: fixed;
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* Header content styling */
+.header-content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5vw;
+  max-width: 50%;
+  bottom: 10%;
+  left: 6vw;
+}
+
+.h2-div {
+  overflow: hidden;
+}
+
+.header-content h2 {
+  font-weight: 500;
+  color: #fff;
+  font-size: max(4.4vw, 22px);
+}
+
+.p-div {
+  overflow: hidden;
+}
+
+.header-content p {
+  color: #fff;
+  font-size: 1.3vw;
+}
+
+.header-content .btn {
+  border: none;
+  color: #747474;
+  font-weight: 500;
+  padding: 1vw 2.3vw;
+  background-color: #fff;
+  font-size: max(1vw, 30px);
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1050px) {
+  .header-content {
+    max-width: 45%;
+  }
+  .header-content h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 750px) {
+  .header-content {
+    max-width: 65%;
+  }
+  .header-content p {
+    display: none;
+  }
+  .header-content .btn {
+    padding: 2vw 4vw;
+    font-size: 20px;
+  }
+}
+
+/* Optimized for smaller devices */
+@media (max-width: 500px) {
+  .header {
+    height: auto;
+  }
+  .header video {
+    border-radius: 20px;
+  }
+  .header-content {
+    max-width: 90%;
+    gap: 1.2vw;
+    bottom: 5%;
+    left: 5vw;
+  }
+  .header-content h2 {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .header-content .btn {
+    padding: 1.2vw 2.5vw;
+    font-size: 14px;
+  }
+}
