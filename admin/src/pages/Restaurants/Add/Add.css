@@ -1,0 +1,46 @@
+.add{
+    width: 70%;
+    margin-left: max(5vw, 25px);
+    margin-top: 50px;
+    color: #6d6d6d;
+    font-size: 16px;
+}
+.add form{
+    gap: 20px;
+}
+.add-image-upload img{
+    width: 200px;
+}
+.add-product-name, .add-product-description{
+    width: max(40%, 280px);
+}
+.add-product-name input, .add-product-description textarea{
+    padding: 10px;
+    font-size: 1rem;
+}
+.add-product-name select{
+    padding: 10px;
+    font-size: 1rem;
+}
+.add-location-price{
+    display: flex;
+    gap: 10px;
+}
+.add-location input{
+    width: max(30%, 200px);
+    padding: 10px;
+    font-size: 1rem;
+}
+.add-price input{
+    width: max(20%, 180px);
+    padding: 10px;
+    font-size: 1rem;
+}
+.add-btn{
+    width: 120px;
+    border: none;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
